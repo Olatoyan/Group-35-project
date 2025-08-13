@@ -1,0 +1,27 @@
+Loading data...
+2025-08-03 11:59:24,622 - INFO - Loaded 8 players from sample_players.csv
+2025-08-03 11:59:24,622 - INFO - Loaded 8 games from sample_games.csv
+
+============================================================
+TEAM PERFORMANCE REPORT: ARSENAL
+============================================================
+
+MATCH STATISTICS:
+• Games Played: 4
+• Wins: 2 (50.0%)
+• Draws: 2
+• Losses: 0
+• Points: 8
+
+SCORING STATISTICS:
+• Goals For: 5
+• Goals Against: 3
+• Goal Difference: 2
+• Total Goals Scored: 18
+• Total Assists: 13
+• Average Pass Accuracy: 86.55%
+
+PERFORMANCE ANALYSIS:
+• GOOD PERFORMANCE: Above average win rate
+• POSITIVE GOAL DIFFERENCE: Team is scoring more than conceding
+

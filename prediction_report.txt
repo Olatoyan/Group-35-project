@@ -1,0 +1,24 @@
+Loading data...
+2025-08-03 11:59:29,888 - INFO - Loaded 8 players from sample_players.csv
+2025-08-03 11:59:29,889 - INFO - Loaded 8 games from sample_games.csv
+
+================================================================================
+PREDICTION AND RECOMMENDATION REPORT
+================================================================================
+
+CURRENT LEAGUE STANDINGS PREDICTIONS:
+• Liverpool: Strong contender for top position
+• Arsenal: Strong contender for top position
+• Manchester United: Strong contender for top position
+
+SCORING PREDICTIONS:
+• Expected goals per game: 2.62 ± 1.51
+• Home teams expected to score 1.38 goals on average
+• Away teams expected to score 1.25 goals on average
+
+STRATEGIC RECOMMENDATIONS:
+• High-scoring league - prioritize attacking strategies
+• Arsenal: Needs attacking improvements
+• Manchester United: Needs attacking improvements
+• Chelsea: Needs attacking improvements
+

@@ -1,0 +1,9 @@
+name,team,position,games_played,goals_scored,assists,minutes_played,yellow_cards,red_cards,shots_on_target,total_shots,pass_accuracy,tackles,interceptions
+John Smith,Arsenal,Forward,15,12,5,1350,2,0,25,35,85.5,8,12
+Mike Johnson,Chelsea,Midfielder,18,8,12,1620,3,0,18,28,88.2,45,23
+David Wilson,Manchester United,Forward,16,15,3,1440,1,0,30,42,82.1,5,8
+James Brown,Liverpool,Defender,20,2,1,1800,4,1,3,8,91.3,67,34
+Robert Davis,Arsenal,Midfielder,17,6,8,1530,2,0,15,25,87.6,38,19
+William Miller,Chelsea,Forward,14,10,4,1260,1,0,22,32,84.9,6,10
+Richard Garcia,Manchester United,Defender,19,1,2,1710,5,0,2,5,89.7,72,41
+Joseph Rodriguez,Liverpool,Midfielder,16,7,9,1440,3,0,16,26,86.4,42,21
